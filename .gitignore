@@ -1,8 +1,7 @@
-node_modules/
-.env
-npm-debug.log
-yarn-error.log
-test.md
-backend/target
+venv
 .vscode
-xz-java-malicious/target/
+*.log
+*.pyc
+*.html
+*.zip
+test.bat
